@@ -1,26 +1,13 @@
-# Pranav Galgatte — Portfolio Website
-
-A responsive static portfolio website built with HTML, CSS and JavaScript. It is compatible with GitHub Pages.
+# Pranav Galgatte — Premium Portfolio
 
 ## Files
-- `index.html` — website content and sections
-- `style.css` — responsive light-theme styling
-- `script.js` — mobile navigation interaction
-
-## Before publishing
-1. Replace `your.email@example.com` in `index.html` with your real email.
-2. Replace the LinkedIn and GitHub links with your profile URLs.
-3. Review project descriptions and ensure they accurately describe your work.
-4. Add certificates or achievements only if verified.
+- `index.html` — portfolio content and structure
+- `style.css` — responsive premium visual design
+- `script.js` — mobile navigation and reveal effects
+- `assets/pranav-profile.jpg` — profile photo
+- `assets/pg-logo.png` — PG brand logo
 
 ## Publish with GitHub Pages
-1. Create a GitHub repository, for example `pranav-portfolio`.
-2. Upload `index.html`, `style.css`, `script.js`, and `README.md` to the repository root.
-3. Open **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**.
-5. Select branch **main** and folder **/(root)**, then save.
-6. Wait for the deployment to finish. Your site will be available at:
-   `https://YOUR-USERNAME.github.io/pranav-portfolio/`
+Upload/replace `index.html`, `style.css`, `script.js`, and the complete `assets` folder in the root of your existing repository. Commit the changes. Keep GitHub Pages set to `main` and `/(root)`.
 
-For a user/organization site repository named `YOUR-USERNAME.github.io`, the URL is:
-`https://YOUR-USERNAME.github.io/`
+Contact links use the email and LinkedIn profile details available in the supplied resume. Project descriptions are deliberately labelled as learning projects or concepts where appropriate.
